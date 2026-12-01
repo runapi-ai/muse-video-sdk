@@ -3,7 +3,7 @@
   "runapi": {
     "slug": "muse-video"
   },
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "RunAPI Muse Video SDK for text-to-video and single-image-to-video workflows in JavaScript, Python, Ruby, Go, and Java",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",

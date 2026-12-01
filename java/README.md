@@ -3,7 +3,7 @@
 The Muse Video Java SDK exposes text-to-video and single-image-to-video tasks.
 
 ```kotlin
-implementation("ai.runapi:runapi-muse-video:0.2.0")
+implementation("ai.runapi:runapi-muse-video:0.3.0")
 ```
 
 ```java

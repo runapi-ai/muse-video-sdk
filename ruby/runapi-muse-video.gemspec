@@ -4,7 +4,7 @@ Dir.chdir(__dir__) do
 
   Gem::Specification.new do |spec|
     spec.name = "runapi-muse-video"
-    spec.version = "0.2.0"
+    spec.version = "0.3.0"
     spec.metadata["runapi_slug"] = "muse-video"
     spec.authors = ["RunAPI"]
     spec.email = ["contact@runapi.ai"]
