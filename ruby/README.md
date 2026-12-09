@@ -1,23 +1,36 @@
-# RunAPI Muse Video Ruby SDK
+# Muse Video Ruby SDK for RunAPI
 
-Create asynchronous Muse Video tasks from a prompt or one source image.
+Use `runapi-muse-video` to create Muse Video tasks from a prompt or a single image.
+
+## Install
+
+```bash
+gem install runapi-muse-video
+```
+
+## Quick start
 
 ```ruby
 require "runapi/muse_video"
 
-client = RunApi::MuseVideo::Client.new
+client = RunApi::MuseVideo::Client.new # reads RUNAPI_API_KEY
 task = client.text_to_video.create(
   model: "muse-video-v1",
   prompt: "A city at dawn"
 )
-
-completed = client.image_to_video.run(
-  model: "muse-video-v1",
-  prompt: "Animate this scene",
-  image_url: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
-)
+result = client.text_to_video.get(task.id)
 ```
 
-Use `create` and `get` for asynchronous workflows, or `run` to poll until completion. Generated file URLs are temporary; store needed results in durable storage during their retention window.
+Use `create` and `get` for asynchronous workflows, or `run` to poll until completion. RunAPI-generated file URLs are temporary. Download and store generated videos in your own durable storage within 7 days; do not treat returned URLs as long-term assets.
 
-See the [Muse Video catalog](https://runapi.ai/models/muse-video) for current model details and pricing.
+## Links
+
+- [Model reference](https://runapi.ai/models/muse-video)
+- [API reference](https://runapi.ai/docs/api/muse-video/text-to-video)
+- [SDK docs](https://runapi.ai/docs/resources/sdks)
+- [Pricing and rate limits](https://runapi.ai/models/muse-video)
+- [Repository](https://github.com/runapi-ai/muse-video-sdk)
+
+## License
+
+Licensed under the Apache License, Version 2.0.

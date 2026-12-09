@@ -1,6 +1,14 @@
-# RunAPI Muse Video Go SDK
+# Muse Video Go SDK for RunAPI
 
-Create asynchronous Muse Video tasks from a prompt or one source image.
+Use `github.com/runapi-ai/muse-video-sdk/go` to create Muse Video tasks from a prompt or a single image.
+
+## Install
+
+```bash
+go get github.com/runapi-ai/muse-video-sdk/go@latest
+```
+
+## Quick start
 
 ```go
 import (
@@ -28,6 +36,16 @@ if err != nil {
 fmt.Println(task.ID)
 ```
 
-Use `Create` and `Get` for asynchronous workflows, or `Run` to poll until completion. Generated file URLs are temporary; store needed results in durable storage during their retention window.
+Use `Create` and `Get` for asynchronous workflows, or `Run` to poll until completion. RunAPI-generated file URLs are temporary. Download and store generated videos in your own durable storage within 7 days; do not treat returned URLs as long-term assets.
 
-See the [Muse Video catalog](https://runapi.ai/models/muse-video) for current model details and pricing.
+## Links
+
+- [Model reference](https://runapi.ai/models/muse-video)
+- [API reference](https://runapi.ai/docs/api/muse-video/text-to-video)
+- [SDK docs](https://runapi.ai/docs/resources/sdks)
+- [Pricing and rate limits](https://runapi.ai/models/muse-video)
+- [Repository](https://github.com/runapi-ai/muse-video-sdk)
+
+## License
+
+Licensed under the Apache License, Version 2.0.
